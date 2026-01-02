@@ -1,6 +1,8 @@
 import React from "react";
 import logos from "../assets/logos.png";
 
+// love
+
 const Footer = () => {
 
   const countries = [
