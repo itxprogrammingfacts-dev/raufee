@@ -5,12 +5,7 @@ import logos from "../assets/logos.png";
 
 const Footer = () => {
 
-  const countries = [
-  { code: "PK", name: "Pakistan", flag: "https://flagcdn.com/w40/pk.png" },
-  { code: "US", name: "USA", flag: "https://flagcdn.com/w40/us.png" },
-  { code: "UK", name: "UK", flag: "https://flagcdn.com/w40/gb.png" },
-  { code: "AE", name: "UAE", flag: "https://flagcdn.com/w40/ae.png" },
-];
+
 
 
   return (
@@ -114,8 +109,8 @@ const Footer = () => {
     >
       <i className="fa-brands fa-apple text-4xl"></i>
       <div className="text-left  mt-3">
-        <p className="text-xs">Download on the</p>
-        <p className="text-sm font-semibold">App Store</p>
+        <p className="text-xs mb-0">Download on the</p>
+        <p className="text-sm font-semibold mt-0">App Store</p>
       </div>
     </a>
 
@@ -126,8 +121,8 @@ const Footer = () => {
     >
       <i className="fa-brands fa-google-play text-3xl"></i>
       <div className="text-left  mt-3 ">
-        <p className="text-xs">GET IT ON</p>
-        <p className="text-sm font-semibold">Google Play</p>
+        <p className="text-xs mb-0">GET IT ON</p>
+        <p className="text-sm font-semibold mt-0">Google Play</p>
       </div>
     </a>
   </div>

@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
 import bannerImg from '../assets/banner.jpg';
 import ProductCard from '../Components/ProductCard';
+import DealsSection from '../Components/DealSection';
+
+import userpic from "../assets/user-pic.png";
 
 export default function EcommerceHome() {
   const [products, setProducts] = useState([]);
@@ -60,20 +63,38 @@ export default function EcommerceHome() {
             <h3 className="text-xl mb-4 text-white">Electronic items</h3>
             <button className="bg-white px-4 py-2 rounded shadow hover:bg-gray-100">
               Learn more
-            </button>
+            </button> 
           </div>
         </div>
 
         {/* USER BOX */}
         <aside className="col-span-12 md:col-span-3 space-y-4">
+          
           <div className="bg-blue-100 rounded-xl shadow-sm p-4">
-            <p className="font-medium">Hi, user</p>
-            <p className="text-sm text-gray-500 mb-3">Let’s get started</p>
-            <button className="w-full bg-blue-600 text-white py-2 rounded mb-2">
-              Join now
-            </button>
-            <button className="w-full border bg-white text-blue-400 py-2 rounded">Log in</button>
-          </div>
+
+  {/* Profile row */}
+  <div className="flex items-center gap-3 mb-1">
+    <img
+      src={userpic}
+      alt="profile"
+      className=" h-16 w-16 pb-2 mb-2 rounded-full"
+    />
+
+    <div>
+      <p className="font-medium text-gray-800 leading-tight mb-0">Hi, user</p>
+      <p className="text-sm text-gray-500 leading-tight mt-0">Let’s get started</p>
+    </div>
+  </div>
+
+  <button className="w-full bg-blue-600 text-white py-2 rounded mb-2">
+    Join now
+  </button>
+
+  <button className="w-full border bg-white text-blue-500 py-2 rounded">
+    Log in
+  </button>
+
+</div>
           <div className="bg-orange-400 p-4 rounded-xl text-sm">
             Get US $10 off with a new supplier
           </div>
@@ -85,20 +106,17 @@ export default function EcommerceHome() {
 
   <br />
 
-      {/* PRODUCTS */}
-      <section className="max-w-7xl mx-auto px-4 pb-10">
-        <h2 className="text-xl font-semibold mb-4">Deals and offers</h2>
 
-        {loading ? (
-          <p>Loading products...</p>
-        ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {filteredProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
-        )}
-      </section>
+
+      {/* DEALS SECTION */}
+      {loading ? (
+        <p></p>
+      ) : (
+        <DealsSection products={filteredProducts} />
+      )}   
+
+
+
 
       {/* INQUIRY SECTION */}
       <section className="bg-blue-100 py-10 border rounded-xl  max-w-7xl mx-auto px-4 py-6">

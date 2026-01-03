@@ -1,20 +1,26 @@
 export default function ProductCard({ product }) {
   return (
-    <div
-      className="bg-white rounded-xl shadow-sm p-4 hover:shadow transition"
-    >
+    <div className="border rounded-xl p-4 text-center hover:shadow-lg transition hover:scale-105">
+
+      {/* Image */}
       <img
         src={product.image}
         alt={product.title}
-        className="h-32 mx-auto object-contain"
+        className="h-28 mx-auto object-contain"
       />
+
+      {/* Title */}
       <h3 className="text-sm mt-3 line-clamp-2">
         {product.title}
       </h3>
+
+      {/* Price */}
       <p className="font-semibold mt-1">${product.price}</p>
-      <button className="mt-3 w-full bg-blue-600 text-white py-2 rounded-lg text-sm">
-        Add to cart
-      </button>
+
+      {/* Discount */}
+      <span className="inline-block mt-2 text-xs bg-red-100 text-red-600 px-2 py-1 rounded">
+        -25%
+      </span>
     </div>
   );
 }
